@@ -9,3 +9,13 @@ To run tests simply run:
 ```
 npm test -- -t 'playground'
 ```
+
+## Helicopter simulation
+
+Run a simple helicopter with PID controllers following waypoints:
+
+```
+node ./src/playground/playground.js
+```
+
+CSV log will be saved to `helicopter_log.csv`.
